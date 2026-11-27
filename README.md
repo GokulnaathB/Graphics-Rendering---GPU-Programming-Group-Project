@@ -1,4 +1,4 @@
-# GPU Ray Tracing using CUDA
+# GPU Ray Tracing using Cuda Programming 
 
 A simple GPU-based ray tracing renderer implemented in **C++ and NVIDIA CUDA**. The program renders a 3D scene containing three coloured spheres with diffuse lighting and a gradient background.
 
