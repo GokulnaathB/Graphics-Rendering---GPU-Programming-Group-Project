@@ -1,6 +1,3 @@
-
-%%writefile gpu_renderer.cu
-
 #include <cuda_runtime.h>
 #include <iostream>
 #include <fstream>
