@@ -1,4 +1,4 @@
-This project was implemented on Google Colab.
+This project was implemented on Google Colab: https://colab.research.google.com/drive/1z2ey_2BGAmBMU0NYMpcpiE133SxtJ4ea?usp=sharing
 
 # GPU Ray Tracing using Cuda Programming 
 
